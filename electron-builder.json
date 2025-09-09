@@ -1,0 +1,16 @@
+{
+    "appId": "com.pepegasIndustries.ElectronApp",
+    "files": ["dist-electron", "dist-react"],
+    "extraResources": ["dist-electron/preload.cjs", "src//UI/assets/**"],
+    "icon": "./desktopIcon.png",
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    },
+    "win": {
+      "target": ["portable", "msi"]
+    }
+  }
